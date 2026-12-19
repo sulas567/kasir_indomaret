@@ -1,69 +1,94 @@
-# CodeIgniter 4 Application Starter
+# 🏪 WEB KASIR INDOMARET
 
-## What is CodeIgniter?
+Aplikasi web kasir dan manajemen toko berbasis **CodeIgniter 4** dan **MySQL**. Aplikasi ini dikembangkan untuk membantu proses pengelolaan toko, mulai dari manajemen produk, persediaan barang, transaksi penjualan, hingga laporan penjualan.
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+> **Catatan:** Proyek ini dibuat untuk keperluan pembelajaran dan simulasi akademik. Proyek ini bukan aplikasi resmi dan tidak berafiliasi dengan Indomaret maupun PT Indomarco Prismatama.
 
-This repository holds a composer-installable app starter.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-4.7.6-EF4223?logo=codeigniter&logoColor=white)
+![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1?logo=mysql&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+---
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+## 📑 Daftar Isi
 
-## Installation & updates
+- [Tentang Proyek](#-tentang-proyek)
+- [Fitur Aplikasi](#-fitur-aplikasi)
+- [Teknologi](#-teknologi-yang-digunakan)
+- [Persyaratan Sistem](#-persyaratan-sistem)
+- [Struktur Proyek](#-struktur-proyek)
+- [Instalasi](#-instalasi-dan-konfigurasi)
+- [Menjalankan Aplikasi](#-menjalankan-aplikasi)
+- [Hak Akses Pengguna](#-hak-akses-pengguna)
+- [Struktur Database](#-struktur-database)
+- [Keamanan](#-catatan-keamanan)
+- [Lisensi](#-lisensi)
 
-`composer create-project codeigniter4/appstarter` then `composer update` whenever
-there is a new release of the framework.
+---
 
-When updating, check the release notes to see if there are any changes you might need to apply
-to your `app` folder. The affected files can be copied or merged from
-`vendor/codeigniter4/framework/app`.
+## 📌 Tentang Proyek
 
-## Setup
+**WEB KASIR INDOMARET** merupakan aplikasi berbasis web yang dikembangkan untuk menyimulasikan aktivitas operasional toko.
 
-Copy `env` to `.env` and tailor for your app, specifically the baseURL
-and any database settings.
+Aplikasi ini menyediakan fasilitas pengelolaan data perusahaan, cabang, produk, kategori, stok, pengguna, transaksi penjualan, serta laporan.
 
-## Important Change with index.php
+Sistem memiliki dua jenis pengguna utama, yaitu Administrator dan Kasir, dengan hak akses yang disesuaikan berdasarkan perannya.
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+## ✨ Fitur Aplikasi
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+### 👨‍💼 Administrator
 
-**Please** read the user guide for a better explanation of how CI4 works!
+- Dashboard administrator.
+- Pengelolaan profil perusahaan.
+- Pengelolaan data cabang atau toko.
+- Pengelolaan kategori produk.
+- Pengelolaan data produk.
+- Pengaturan status produk aktif dan nonaktif.
+- Pengelolaan persediaan barang.
+- Pencatatan stok masuk dan stok keluar.
+- Penyesuaian stok.
+- Pengelolaan akun dan hak akses pengguna.
+- Pengelolaan transaksi penjualan.
+- Melihat riwayat transaksi.
+- Melihat dan mencetak struk transaksi.
+- Melihat laporan penjualan.
 
-## Repository Management
+### 🧾 Kasir
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+- Dashboard kasir.
+- Melakukan transaksi penjualan.
+- Mengelola barang dalam transaksi.
+- Menyelesaikan transaksi penjualan.
+- Melihat riwayat transaksi.
+- Melihat dan mencetak struk transaksi.
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+## 💻 Teknologi yang Digunakan
 
-## Server Requirements
+| Teknologi | Keterangan |
+|---|---|
+| PHP | Bahasa pemrograman backend |
+| CodeIgniter 4 | Framework aplikasi web |
+| MySQL | Sistem manajemen database |
+| Composer | Manajemen dependensi PHP |
+| HTML | Struktur halaman web |
+| CSS | Tampilan antarmuka |
+| JavaScript | Interaksi halaman web |
+| Git & GitHub | Version control dan penyimpanan source code |
 
-PHP version 8.2 or higher is required, with the following extensions installed:
+## ⚙️ Persyaratan Sistem
 
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
+Sebelum menjalankan aplikasi, pastikan perangkat sudah memiliki:
 
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - The end of life date for PHP 8.1 was December 31, 2025.
-> - If you are still using below PHP 8.2, you should upgrade immediately.
-> - The end of life date for PHP 8.2 will be December 31, 2026.
+- PHP 8.2 atau lebih baru.
+- Composer.
+- MySQL Server.
+- MySQL Workbench (opsional).
+- Web browser.
+- Ekstensi PHP yang diperlukan CodeIgniter 4, seperti `intl`, `mbstring`, `mysqli`, dan `curl`.
 
-Additionally, make sure that the following extensions are enabled in your PHP:
+Periksa instalasi PHP dan Composer melalui terminal:
 
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+```bash
+php -v
+composer --version
